@@ -294,6 +294,15 @@
       "audio": "episodes/ep27-valentich/voiceover.mp3",
       "status": "scheduled",
       "buffer_note": "scheduled via Buffer web 2026-11-30T16:30:00Z (08:30 Vancouver PST); post IDs not exposed by web UI"
+    },
+    {
+      "id": "ep28-flight-19",
+      "title": "The Wow! Signal: Flight 19 — Five Bombers Vanished Over the Bermuda Triangle",
+      "description": "December 5th, 1945: five Navy Avengers take off from Fort Lauderdale on a routine training flight — and never come back. Two hours in, the flight leader radios: 'I don't know where we are. We must have got lost after that last turn.' His compasses had failed. At 6:20 PM, a last message: prepare to ditch when the fuel runs out. Then silence. A rescue plane takes off with thirteen men aboard — and vanishes too. Six planes. Twenty-seven men. The biggest search yet finds nothing. No wreckage. No bodies. So what happened? Which side are you on?",
+      "hashtags": "#mystery #unsolved #flight19 #bermudatriangle #vanished",
+      "audio": "episodes/ep28-flight-19/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep28-flight-19/final_video.mp4"
     }
   ]
 }
