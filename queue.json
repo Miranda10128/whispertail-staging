@@ -311,8 +311,9 @@
       "description": "March 4th, 1918: the USS Cyclops, a Navy collier longer than a football field, leaves Barbados for Baltimore — loaded with eleven thousand tons of manganese ore. She was already in trouble: her starboard engine was cracked, and she was riding so low the waterline was over her limit. She was due in Baltimore in nine days. She never arrived. No distress call. No wreckage. No bodies. President Wilson said: 'Only God and the sea know what happened.' Her two sister ships vanished the same way. So what happened? Which side are you on?",
       "hashtags": "#mystery #unsolved #usscyclops #bermudatriangle #vanished",
       "audio": "episodes/ep29-uss-cyclops/voiceover.mp3",
-      "status": "ready",
-      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep29-uss-cyclops/final_video.mp4"
+      "status": "scheduled",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep29-uss-cyclops/final_video.mp4",
+      "buffer_note": "scheduled via Buffer web 2026-12-02T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 09:30 AM (America/Vancouver) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep29-uss-cyclops/final_video.mp4"
     }
   ]
 }
