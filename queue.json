@@ -314,6 +314,15 @@
       "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep29-uss-cyclops/final_video.mp4",
       "buffer_note": "scheduled via Buffer web 2026-12-02T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 09:30 AM (America/Vancouver) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep29-uss-cyclops/final_video.mp4"
+    },
+    {
+      "id": "ep30-beaumont-children",
+      "title": "The Wow! Signal: The Beaumont Children — Three Children Vanished From an Australian Beach",
+      "description": "January 26th, 1966: three children — Jane, nine, Arnna, seven, and Grant, four — catch a five-minute bus to Glenelg Beach near Adelaide, and never come home. Witnesses saw them playing with a tall blond man by the sprinklers. At half past twelve they were seen buying lunch at a cake shop — Jane paid with a one-pound note, though her purse was stolen. No trace. No bodies. No answers. Sixty years on, the case is still open, with a million-dollar reward still waiting. Their disappearance changed Australia forever. So what happened? Which side are you on?",
+      "hashtags": "#mystery #unsolved #beaumontchildren #vanished #truecrime",
+      "audio": "episodes/ep30-beaumont-children/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep30-beaumont-children/final_video.mp4"
     }
   ]
 }
