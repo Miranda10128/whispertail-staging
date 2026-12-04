@@ -331,8 +331,9 @@
       "description": "June 7th, 1992: three women vanish from a house in Springfield, Missouri — Suzie Streeter, nineteen, Stacy McCall, eighteen, and Suzie's mother Sherrill Levitt, forty-seven. They came home from graduation night at two in the morning. By sunrise they were gone: no struggle, no broken locks, just one smashed porch light and an answering-machine message erased by mistake. Everything they owned was still there. Thirty-four years later, the case is still open. So what happened? Which side are you on?",
       "hashtags": "#mystery #unsolved #springfieldthree #vanished #truecrime",
       "audio": "episodes/ep31-springfield-three/voiceover.mp3",
-      "status": "ready",
-      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep31-springfield-three/final_video.mp4"
+      "status": "scheduled",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep31-springfield-three/final_video.mp4",
+      "buffer_note": "scheduled via Buffer web 2026-12-04T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 09:30 AM (America/Vancouver) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep31-springfield-three/final_video.mp4"
     }
   ]
 }
