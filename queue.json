@@ -344,6 +344,16 @@
       "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep32-norfolk-regiment/final_video.mp4",
       "buffer_note": "scheduled via Buffer web 2026-12-05T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 9:30 AM Dec 5 for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep32-norfolk-regiment/final_video.mp4"
+    },
+    {
+      "id": "ep33-ss-waratah",
+      "title": "The Wow! Signal: SS Waratah — 211 People Sailed Into a Storm",
+      "description": "July 26th, 1909: the SS Waratah leaves Durban for Cape Town with 211 people aboard — a brand-new luxury liner on only her second voyage. The next morning, another ship spots her off the Wild Coast, they exchange lamp signals, and she vanishes over the horizon by half past nine. Due in Cape Town on July 29th, she never arrived. No distress call. No wreckage. No bodies. No lifeboats. One passenger got off at Durban after dreaming the ship would sink — he lived. Everyone else is still missing. So what happened? Which side are you on?",
+      "hashtags": "#mystery #unsolved #sswaratah #vanished #ghostship",
+      "audio": "episodes/ep33-ss-waratah/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep33-ss-waratah/final_video.mp4",
+      "next_episode": "ep34 Kuldhara — a village walks out overnight (Rajasthan, 1825; verify facts first)"
     }
   ]
 }
