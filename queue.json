@@ -351,9 +351,10 @@
       "description": "July 26th, 1909: the SS Waratah leaves Durban for Cape Town with 211 people aboard — a brand-new luxury liner on only her second voyage. The next morning, another ship spots her off the Wild Coast, they exchange lamp signals, and she vanishes over the horizon by half past nine. Due in Cape Town on July 29th, she never arrived. No distress call. No wreckage. No bodies. No lifeboats. One passenger got off at Durban after dreaming the ship would sink — he lived. Everyone else is still missing. So what happened? Which side are you on?",
       "hashtags": "#mystery #unsolved #sswaratah #vanished #ghostship",
       "audio": "episodes/ep33-ss-waratah/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep33-ss-waratah/final_video.mp4",
-      "next_episode": "ep34 Kuldhara — a village walks out overnight (Rajasthan, 1825; verify facts first)"
+      "next_episode": "ep34 Kuldhara — a village walks out overnight (Rajasthan, 1825; verify facts first)",
+      "buffer_note": "scheduled via Buffer web 2026-12-06T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep33-ss-waratah/final_video.mp4; CORRECTION: Buffer account timezone is Toronto (not GMT-7 as in ep28-32), so queue shows 11:30 AM Toronto = 16:30Z; initial 09:30 save was 14:30Z (06:30 Vancouver, 2h early) and was corrected to 11:30 AM, re-verified on queue page for both channels"
     }
   ]
 }
