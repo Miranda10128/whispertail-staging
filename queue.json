@@ -355,6 +355,16 @@
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep33-ss-waratah/final_video.mp4",
       "next_episode": "ep34 Kuldhara — a village walks out overnight (Rajasthan, 1825; verify facts first)",
       "buffer_note": "scheduled via Buffer web 2026-12-06T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep33-ss-waratah/final_video.mp4; CORRECTION: Buffer account timezone is Toronto (not GMT-7 as in ep28-32), so queue shows 11:30 AM Toronto = 16:30Z; initial 09:30 save was 14:30Z (06:30 Vancouver, 2h early) and was corrected to 11:30 AM, re-verified on queue page for both channels"
+    },
+    {
+      "id": "ep34-kuldhara",
+      "title": "The Wow! Signal: Kuldhara — A Village Walked Out Overnight",
+      "description": "1825: Kuldhara, a prosperous village in India's Thar Desert, eighteen kilometres from Jaisalmer — and one night, fifteen hundred people walked out and never came back. Legend says the minister Salim Singh demanded the chief's daughter as his bride and threatened ruinous taxes if they refused. The elders chose to leave — all of them, Kuldhara and eighty-three villages around it — cursing the land so no one would ever settle there again. Two centuries on, the houses still stand empty. But the records tell another story: the wells had dried up by 1815, and eight hundred people became thirty-seven. So did they flee in one night — or slowly fade away over decades? Which side are you on?",
+      "hashtags": "#mystery #unsolved #kuldhara #vanished #ghostvillage",
+      "audio": "episodes/ep34-kuldhara/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep34-kuldhara/final_video.mp4",
+      "next_episode": "ep35 Atlantis — a city that sank in a single day and night (Plato's account; verify facts first)"
     }
   ]
 }
