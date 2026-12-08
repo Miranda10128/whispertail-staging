@@ -373,9 +373,10 @@
       "description": "Plato wrote it down 2,400 years ago: beyond the Pillars of Hercules lay Atlantis — an island larger than Libya and Asia combined, ruled by kings descended from Poseidon, its capital rings of land and water clad in orichalcum. Then it turned on Athens, Athens stood alone and won, and in a single day and night of earthquakes and floods the whole island sank beneath the sea. But no trace of Atlantis exists outside Plato's own words. Was it a real lost empire — or a warning story about pride? Which side are you on?",
       "hashtags": "#mystery #unsolved #atlantis #lostcity #plato",
       "audio": "episodes/ep35-atlantis/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep35-atlantis/final_video.mp4",
-      "next_episode": "ep36 Easter Island — fifteen thousand people vanished, only giant stone heads left (verify: peak ~15,000, 111 left by 1877, ~1,000 moai)"
+      "next_episode": "ep36 Easter Island — fifteen thousand people vanished, only giant stone heads left (verify: peak ~15,000, 111 left by 1877, ~1,000 moai)",
+      "buffer_note": "scheduled via Buffer web 2026-12-08T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 8 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep35-atlantis/final_video.mp4; no Next Available issue this time, both posts showed 11:30 AM on first save and after reload"
     }
   ]
 }
