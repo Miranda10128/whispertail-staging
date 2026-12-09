@@ -384,9 +384,10 @@
       "description": "Fifteen thousand people lived on the most remote island on Earth — then they vanished, leaving only giant stone heads. Polynesians reached Rapa Nui by canoe around 1200 and carved nearly a thousand moai, stone giants up to thirty feet tall. A century before Europeans arrived, the island may have held fifteen thousand people. But when Jacob Roggeveen landed on Easter Sunday 1722, he found only two or three thousand on a treeless island, its statues already toppled. Jared Diamond's verdict: they cut down every last tree to move their statues — ecological suicide. Hunt and Lipo say rats ate the palm seeds, and the people never crashed at all. The real killer came by sea: in 1862, Peruvian slave ships took fifteen hundred islanders, and a dozen came home carrying smallpox. By 1877, only 111 were left. So what happened? Which side are you on?",
       "hashtags": "#mystery #unsolved #easterisland #rapanui #moai",
       "audio": "episodes/ep36-easter-island/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep36-easter-island/final_video.mp4",
-      "next_episode": "ep37 Roanoke — 115 colonists vanished, 'CROATOAN' carved in a tree (verify: 1587, John White, 115 settlers)"
+      "next_episode": "ep37 Roanoke — 115 colonists vanished, 'CROATOAN' carved in a tree (verify: 1587, John White, 115 settlers)",
+      "buffer_note": "scheduled via Buffer web 2026-12-09T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 9 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep36-easter-island/final_video.mp4; import stalled at 0% ~60s then completed; YouTube description paste duplicated once, cleared and refilled, title re-set verbatim and verified before submit"
     }
   ]
 }
