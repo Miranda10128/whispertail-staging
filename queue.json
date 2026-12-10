@@ -388,6 +388,16 @@
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep36-easter-island/final_video.mp4",
       "next_episode": "ep37 Roanoke — 115 colonists vanished, 'CROATOAN' carved in a tree (verify: 1587, John White, 115 settlers)",
       "buffer_note": "scheduled via Buffer web 2026-12-09T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 9 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep36-easter-island/final_video.mp4; import stalled at 0% ~60s then completed; YouTube description paste duplicated once, cleared and refilled, title re-set verbatim and verified before submit"
+    },
+    {
+      "id": "ep37-roanoke",
+      "title": "The Wow! Signal: Roanoke — 115 Colonists Vanished, Leaving One Word Carved in a Tree",
+      "description": "One hundred fifteen people vanished — and left a single word carved in a tree. In 1587, 115 English settlers landed on Roanoke Island, off the coast of America; weeks later Virginia Dare was born, the first English child born in America. Governor John White sailed home for supplies, and war with Spain stranded him three years. When he returned in 1590, the settlement stood empty — houses taken apart, not burned — and on a post, one word: CROATOAN. No cross beside it, the sign of distress they had agreed. Croatoan was an island fifty miles south, home to friends, but storms stopped White sailing there, and he never saw his family again. Centuries later, a hidden fort appeared under a patch on White's own map, and the Dare Stones claiming to tell their fate were exposed as a hoax. Archaeologists now say they walked away and lived among the Croatoan. So what happened? Which side are you on?",
+      "hashtags": "#mystery #unsolved #roanoke #lostcolony #croatoan",
+      "audio": "episodes/ep37-roanoke/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep37-roanoke/final_video.mp4",
+      "next_episode": "ep38 Franklin Expedition — 1845, two ships Erebus and Terror, 129 men vanished in the Arctic ice"
     }
   ]
 }
