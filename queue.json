@@ -399,6 +399,16 @@
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep37-roanoke/final_video.mp4",
       "next_episode": "ep38 Franklin Expedition — 1845, two ships Erebus and Terror, 129 men vanished in the Arctic ice",
       "buffer_note": "scheduled via Buffer web 2026-12-10T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 10 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep37-roanoke/final_video.mp4; initial default queue times (YouTube 19:48, TikTok 22:20 Toronto) corrected to 11:30 AM Toronto before saving; Facebook deselected (default-on Bodhisattva Nature Foundation unchecked)"
+    },
+    {
+      "id": "ep38-franklin-expedition",
+      "title": "The Wow! Signal: The Franklin Expedition — Two Ships Found Where They Shouldn't Be",
+      "description": "Two ships, 129 men — all of them vanished. In 1845, the Franklin expedition sailed for the Northwest Passage, carrying three years of food. In July, whalers saw them in Baffin Bay — the last time anyone saw them alive. A year later, the ice closed in and never let go. Franklin died in June 1847. Eleven years later, searchers found one sheet of paper. 'All well,' it said — then: 24 dead, the rest abandoning ship. 105 men walked south across the ice. Not one made it. The Inuit had said where the ships lay — in 2014 and 2016, they were found there. But Terror lay 60 miles from where she should have sunk — hatches shut, windows intact, as if someone had sailed her there. So what happened? Which side are you on?",
+      "hashtags": "#mystery #unsolved #franklin #northwestpassage #erebus",
+      "audio": "episodes/ep38-franklin-expedition/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep38-franklin-expedition/final_video.mp4",
+      "next_episode": "ep39 ARA San Juan — 2017, a submarine, 44 sailors vanish without a trace (verify facts first)"
     }
   ]
 }
