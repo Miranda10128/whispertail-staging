@@ -418,9 +418,11 @@
       "description": "Forty-four sailors, one submarine — gone in three hours. On November 15th, 2017, the Argentine submarine ARA San Juan radioed home: seawater flooding in, a battery on fire. She was ordered back to port. That was the last anyone heard from her. Three hours later, listening stations built to catch nuclear tests heard something else — a sound like the ocean crushing steel. For fifteen days, thirteen nations searched an area bigger than Iraq. Seven phone calls raised hope — none were from the submarine. Then silence. For a year. On the first anniversary of the loss, a private search ship found her — imploded, nine hundred metres down, her wreckage scattered across eight thousand square metres. So what happened? Which side are you on?",
       "hashtags": "#mystery #unsolved #arasanjuan #submarine #vanished",
       "audio": "episodes/ep39-ara-san-juan/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep39-ara-san-juan/final_video.mp4",
-      "next_episode": "ep40 MV Derbyshire — 1980, a ship bigger than a football field, 44 people swallowed by Typhoon Orchid (verify facts first)"
+      "next_episode": "ep40 MV Derbyshire — 1980, a ship bigger than a football field, 44 people swallowed by Typhoon Orchid (verify facts first)",
+      "due_at": "2026-12-12T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-12T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 12 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep39-ara-san-juan/final_video.mp4; initial default queue times (TikTok 8:22 AM, YouTube 6:28 PM Toronto) corrected to 11:30 AM Toronto before saving; Facebook deselected (default-on Bodhisattva Nature Foundation unchecked)"
     }
   ]
 }
