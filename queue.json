@@ -434,7 +434,7 @@
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep40-mv-derbyshire/final_video.mp4",
       "next_episode": "ep41 USS Indianapolis — 1945, 880 men in shark-filled water for four days, no one came (verify facts first)",
       "due_at": "2026-12-13T16:30:00.000Z",
-      "buffer_note": "pending Buffer web scheduling 2026-12-13T16:30:00Z (08:30 Vancouver)"
+      "buffer_note": "scheduled via Buffer web 2026-12-13T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 13 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep40-mv-derbyshire/final_video.mp4; Facebook deselected (default-on Bodhisattva Nature Foundation unchecked)"
     }
   ]
 }
