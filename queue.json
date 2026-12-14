@@ -442,9 +442,11 @@
       "description": "Eight hundred eighty men. Four days in the open ocean. And nobody came. On July 30th, 1945, the USS Indianapolis had just delivered parts of the first atomic bomb to Tinian. Shortly after midnight, two torpedoes from the Japanese submarine I-58 tore into her, and she sank in twelve minutes. About three hundred men went down with her. The rest were left floating — few rafts, almost no food or water. No distress call got out, and nobody on shore reported her overdue: the Navy simply did not know. For four days they endured burning sun, salt water and sharks, waiting for a rescue that was not coming. On August 2nd, a patrol plane spotted them by pure chance. Of 1,195 men aboard, only 316 survived. Her captain was court-martialled — and exonerated fifty-five years later. So who failed them? Which side are you on?",
       "hashtags": "#mystery #unsolved #ussindianapolis #ww2 #vanished",
       "audio": "episodes/ep41-uss-indianapolis/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep41-uss-indianapolis/final_video.mp4",
-      "next_episode": "ep42 Dyatlov Pass — 1959, nine hikers cut their tent open from inside and ran into the snow (verify facts first)"
+      "next_episode": "ep42 Dyatlov Pass — 1959, nine hikers cut their tent open from inside and ran into the snow (verify facts first)",
+      "due_at": "2026-12-14T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-14T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 14 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep41-uss-indianapolis/final_video.mp4; YouTube title verbatim, Entertainment, Public, not made for kids, Short; Facebook deselected (0 scheduled posts on Bodhisattva Nature Foundation)"
     }
   ]
 }
