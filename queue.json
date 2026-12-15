@@ -454,10 +454,11 @@
       "description": "Nine hikers. Minus forty degrees. They cut their way out of their own tent. On February 1st, 1959, nine experienced Soviet ski hikers camped on a bare slope in the northern Urals, leaving their boots, coats and food inside the tent. When searchers found it on February 26th, it was empty and cut open from inside, with sock footprints leading a kilometre and a half to the forest. Two bodies lay under a pine by a small fire. Three more lay on the slope, facing back toward the tent. The last four were found in May, under four metres of snow. Six froze to death. Three had crushing chest and skull injuries, with almost no external wounds. Investigators blamed an overwhelming force. In 2020 Russia said avalanche, and a 2021 model showed a small slab could do it. But no avalanche debris was ever found. So what drove them out? Which side are you on?",
       "hashtags": "#mystery #unsolved #dyatlovpass #dyatlov #vanished",
       "audio": "episodes/ep42-dyatlov-pass/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep42-dyatlov-pass/final_video.mp4",
       "next_episode": "ep43 SS Edmund Fitzgerald — 1975, 29 men, one ship, Lake Superior swallowed them whole (verify facts first)",
-      "due_at": "2026-12-15T16:30:00.000Z"
+      "due_at": "2026-12-15T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-15T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 15 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep42-dyatlov-pass/final_video.mp4; YouTube title verbatim, Entertainment, Public, not made for kids, Short; TikTok AI-generated disclosure turned on; Facebook deselected (0 scheduled posts on Bodhisattva Nature Foundation)"
     }
   ]
 }
