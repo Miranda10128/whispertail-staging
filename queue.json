@@ -466,10 +466,11 @@
       "description": "Twenty-nine men. One ship. Ten minutes from 'holding our own' to gone. On November 10th, 1975, the Edmund Fitzgerald — 729 feet, the largest ship ever lost on the Great Lakes — fought a Lake Superior storm loaded with iron ore. By afternoon she was taking on water, listing, both radars dead, guided by radio from another freighter. At 7:10 p.m., asked how she was doing, her captain answered: 'We are holding our own.' Ten minutes later she was gone from radar. No distress call. Searchers found only debris and empty lifeboats; none of the twenty-nine was ever recovered. Her wreck lies 530 feet down, broken in two: bow upright, stern upside down. The Coast Guard blamed flooding through her hatches; her owners said she struck a shoal. Fifty years on, nobody agrees. So what sank her? Which side are you on?",
       "hashtags": "#mystery #unsolved #edmundfitzgerald #lakesuperior #shipwreck",
       "audio": "episodes/ep43-edmund-fitzgerald/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep43-edmund-fitzgerald/final_video.mp4",
       "next_episode": "ep44 Alcatraz escape — 1962, three men dug out of Alcatraz and vanished (verify facts first)",
-      "due_at": "2026-12-16T16:30:00.000Z"
+      "due_at": "2026-12-16T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-16T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 16 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep43-edmund-fitzgerald/final_video.mp4; YouTube title verbatim, Entertainment, Public, not made for kids, Short; TikTok AI-generated disclosure turned on; Facebook deselected (0 scheduled posts on Bodhisattva Nature Foundation); ep42 YouTube failed entry (daily posting limit, Retry Now) still in queue untouched, awaiting user decision"
     }
   ]
 }
