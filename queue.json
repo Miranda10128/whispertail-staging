@@ -478,10 +478,11 @@
       "description": "Three men. One raft made of raincoats. And no bodies, ever found. On June 11th, 1962, Frank Morris and brothers John and Clarence Anglin escaped Alcatraz, the prison nobody escapes, in the freezing currents of San Francisco Bay. For six months they dug behind their sinks and built dummy heads with real human hair. Over fifty stolen raincoats became life vests and a raft, six by fourteen feet, its seams sealed on steam pipes. That night, the dummy heads slept in their beds while the men climbed to the roof, slid down a pipe, and launched into the dark. By morning, a guard pushed one head and it rolled to the floor. Searchers found a paddle and life vests. No men. Seventeen years later, the FBI ruled they most likely drowned. Then a 2013 letter claimed: 'We all made it that night, but barely.' Tests proved nothing. So did they drown, or did they make it? Which side are you on?",
       "hashtags": "#mystery #unsolved #alcatraz #prisonbreak #vanished",
       "audio": "episodes/ep44-alcatraz-escape/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep44-alcatraz-escape/final_video.mp4",
       "next_episode": "ep45 Kursk — 2000, 118 men, one submarine, a note written in the dark (verify facts first)",
-      "due_at": "2026-12-17T16:30:00.000Z"
+      "due_at": "2026-12-17T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-17T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 17 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep44-alcatraz-escape/final_video.mp4; TikTok AI-generated label switched on; Facebook deselected (default-on Bodhisattva Nature Foundation unchecked, 0 scheduled); YouTube title exact, Public, Entertainment, not made for kids, Short"
     }
   ]
 }
