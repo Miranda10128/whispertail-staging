@@ -490,10 +490,11 @@
       "description": "One hundred eighteen men. One submarine. Twenty-three were still alive on the seabed. On August 12th, 2000, the Russian nuclear submarine Kursk was exercising in the Barents Sea, a giant built to sink aircraft carriers. A leaking practice torpedo exploded inside its tube. Two minutes and fifteen seconds later, five to seven warheads detonated together. Kursk hit the seabed 108 metres down. Her rescue buoy had been switched off, and nobody searched for six hours. But in the ninth compartment, twenty-three men were alive in the dark. One wrote a note: 'None of us can escape.' For five days Russia refused British and Norwegian help, while its own rescue craft failed to dock. On August 21st, Norwegian divers finally opened the hatch. The compartment was flooded. All twenty-three were dead. So did help come too late, or could no rescue have saved them? Which side are you on?",
       "hashtags": "#mystery #unsolved #kursk #submarine #vanished",
       "audio": "episodes/ep45-kursk/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep45-kursk/final_video.mp4",
       "next_episode": "ep46 Star Dust — 1947, a plane vanished in the Andes, returned by a glacier 50 years later (verify facts first)",
-      "due_at": "2026-12-18T16:30:00.000Z"
+      "due_at": "2026-12-18T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-18T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 18 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep45-kursk/final_video.mp4; TikTok AI-generated label switched on; Facebook deselected (0 scheduled); YouTube title exact, Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44 daily limit) left untouched"
     }
   ]
 }
