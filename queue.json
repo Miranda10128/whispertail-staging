@@ -495,6 +495,17 @@
       "next_episode": "ep46 Star Dust — 1947, a plane vanished in the Andes, returned by a glacier 50 years later (verify facts first)",
       "due_at": "2026-12-18T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-18T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 18 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep45-kursk/final_video.mp4; TikTok AI-generated label switched on; Facebook deselected (0 scheduled); YouTube title exact, Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44 daily limit) left untouched"
+    },
+    {
+      "id": "ep46-star-dust",
+      "title": "The Wow! Signal: Star Dust — Eleven People, and One Word No One Can Explain",
+      "description": "Eleven people. One airliner. And one word nobody has ever explained. On August 2nd, 1947, the British airliner Star Dust was crossing the Andes from Buenos Aires to Santiago. Four minutes before landing, its radio operator sent a final Morse message ending in one word: STENDEC. Santiago asked him to repeat it. He sent STENDEC twice more. Then silence. Search planes found nothing. No wreck. No bodies. For fifty years, theories multiplied: sabotage, spies, flying saucers. Then in 1998, climbers on Mount Tupungato found a Rolls-Royce engine melting out of a glacier. Star Dust had flown straight into the mountain and been buried by an avalanche within seconds. A jet stream nobody understood had slowed it, so the crew descended too soon, believing the peaks were behind them. But that final word is still unexplained. So was STENDEC a garbled Morse code, or a message we still cannot read? Which side are you on?",
+      "hashtags": "#mystery #unsolved #stardust #andes #vanished",
+      "audio": "episodes/ep46-star-dust/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep46-star-dust/final_video.mp4",
+      "next_episode": "ep47 Air France 447 — 2009, 228 people vanish over the Atlantic in three minutes (verify facts first)",
+      "due_at": "2026-12-19T16:30:00.000Z"
     }
   ]
 }
