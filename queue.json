@@ -507,6 +507,16 @@
       "next_episode": "ep47 Air France 447 — 2009, 228 people vanish over the Atlantic in three minutes (verify facts first)",
       "due_at": "2026-12-19T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-19T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 19 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep46-star-dust/final_video.mp4; TikTok AI-generated label switched on; Facebook deselected (0 scheduled); YouTube title exact, Public, Entertainment, not made for kids, Short; old failed YouTube entries left untouched"
+    },
+    {
+      "id": "ep47-air-france-447",
+      "title": "The Wow! Signal: Air France 447 — 228 People, and Four Minutes Nobody Understood",
+      "description": "Two hundred twenty-eight people. One airliner. Four minutes from normal flight to the ocean. On June 1st, 2009, Air France Flight 447 was crossing the Atlantic from Rio de Janeiro to Paris when ice crystals blocked its speed sensors and the autopilot let go. One pilot pulled the stick back — and kept pulling. The jet climbed, stalled, and fell nose-up for three and a half minutes while the stall warning sounded again and again. Nobody named the stall. For two years the wreck lay nearly four thousand metres down, and no one knew why a modern jet had simply vanished. Then the black boxes were recovered, and the cockpit recording revealed the final words: 'But I have had the stick back the whole time.' The captain understood — seconds too late. So who failed whom? Which side are you on?",
+      "hashtags": "#mystery #airfrance447 #aviation #atlantic #vanished",
+      "audio": "episodes/ep47-air-france-447/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep47-air-france-447/final_video.mp4",
+      "next_episode": "ep48 TWA Flight 800 — 1996, 230 people, an explosion twelve minutes after takeoff (verify facts first)"
     }
   ]
 }
