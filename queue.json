@@ -526,10 +526,11 @@
       "description": "230 people. Twelve minutes after takeoff, their plane exploded. On July 17, 1996, TWA Flight 800 left New York for Paris — and broke apart at 13,700 feet over the Atlantic. Then 258 witnesses said the same thing: a streak of light rose toward the jet. Four years later, investigators blamed fuel vapor and a short circuit. But they could never prove the spark. So what did 258 people see rising?",
       "hashtags": "#twaflight800 #aviationmystery #unsolved #flight800 #mystery",
       "audio": "episodes/ep48-twa-flight-800/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep48-twa-flight-800/final_video.mp4",
       "next_episode": "ep49 Brian Shaffer — 2006, cameras watched a man walk into a bar and never saw him walk out (verify facts first)",
-      "due_at": "2026-12-21T16:30:00.000Z"
+      "due_at": "2026-12-21T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-21T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 21 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 (36.3s, no title card, anomaly-first title, real question); TikTok AI-generated disclosure on; Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched; ep48 YouTube entry did not hit limit this time"
     }
   ]
 }
