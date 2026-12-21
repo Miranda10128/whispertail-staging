@@ -519,6 +519,17 @@
       "next_episode": "ep48 TWA Flight 800 — 1996, 230 people, an explosion twelve minutes after takeoff (verify facts first)",
       "due_at": "2026-12-20T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-20T16:30:00Z (08:30 Vancouver); post IDs not exposed by web UI; queue page re-verified showing 11:30 AM Dec 20 (America/Toronto) for both TikTok and YouTube; video attached via jsDelivr mirror cdn.jsdelivr.net/gh/Miranda10128/whispertail-staging@main/episodes/ep47-air-france-447/final_video.mp4; TikTok AI-generated label switched on (preview: Contains AI-generated media); Facebook deselected (0 scheduled); YouTube title exact, Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
+    },
+    {
+      "id": "ep48-twa-flight-800",
+      "title": "230 people. 12 minutes. Then it exploded — TWA Flight 800",
+      "description": "230 people. Twelve minutes after takeoff, their plane exploded. On July 17, 1996, TWA Flight 800 left New York for Paris — and broke apart at 13,700 feet over the Atlantic. Then 258 witnesses said the same thing: a streak of light rose toward the jet. Four years later, investigators blamed fuel vapor and a short circuit. But they could never prove the spark. So what did 258 people see rising?",
+      "hashtags": "#twaflight800 #aviationmystery #unsolved #flight800 #mystery",
+      "audio": "episodes/ep48-twa-flight-800/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep48-twa-flight-800/final_video.mp4",
+      "next_episode": "ep49 Brian Shaffer — 2006, cameras watched a man walk into a bar and never saw him walk out (verify facts first)",
+      "due_at": "2026-12-21T16:30:00.000Z"
     }
   ]
 }
