@@ -538,10 +538,11 @@
       "description": "Cameras filmed him walk in. No camera filmed him walk out. On April 1, 2006, in Columbus, Ohio, 27-year-old medical student Brian Shaffer rode the escalator up to the Ugly Tuna Saloona at 1:15 a.m. At 1:55, a camera caught him outside the bar. He turned back inside — and vanished from every frame. The bar closed five minutes later. Everyone else came out. Brian never did. One service door led to a construction zone. Did he slip out unwatched, or did something happen inside?",
       "hashtags": "#brianshaffer #missingperson #unsolved #columbus #mystery",
       "audio": "episodes/ep49-brian-shaffer/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep49-brian-shaffer/final_video.mp4",
       "next_episode": "ep50 Lars Mittank — 2014, airport cameras filmed a man sprint out the doors and no one has seen him since (verify facts first)",
-      "due_at": "2026-12-22T16:30:00.000Z"
+      "due_at": "2026-12-22T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-22T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 22 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep49 (39.0s, no title card, anomaly-first title, real question); TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
     }
   ]
 }
