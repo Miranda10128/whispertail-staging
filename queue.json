@@ -543,6 +543,17 @@
       "next_episode": "ep50 Lars Mittank — 2014, airport cameras filmed a man sprint out the doors and no one has seen him since (verify facts first)",
       "due_at": "2026-12-22T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-22T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 22 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep49 (39.0s, no title card, anomaly-first title, real question); TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
+    },
+    {
+      "id": "ep50-lars-mittank",
+      "title": "He climbed the airport fence and vanished — Lars Mittank",
+      "description": "He ran out of an airport, climbed a fence, and vanished into the woods. On July 8, 2014, at Varna Airport in Bulgaria, 28-year-old Lars Mittank was finally flying home after a ruptured eardrum delayed him a day. The night before, he had whispered to his mother that people were trying to kill him. At the airport doctor's office, a man walked in — Lars panicked, left his bags, phone and passport, and sprinted out. Cameras watched him cross the parking lot, scale a barbed-wire fence, and run toward the forest. No confirmed sighting since. Was someone really after him, or was the danger only in his mind?",
+      "hashtags": "#larsmittank #missingperson #unsolved #varna #mystery",
+      "audio": "episodes/ep50-lars-mittank/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep50-lars-mittank/final_video.mp4",
+      "next_episode": "ep51 Maura Murray — 2004, a woman crashed her car, was seen beside it, then vanished (verify facts first)",
+      "due_at": "2026-12-23T16:30:00.000Z"
     }
   ]
 }
