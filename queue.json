@@ -562,10 +562,11 @@
       "description": "She was beside her crashed car. Nineteen minutes later, police found only the car. On February 9, 2004, on Route 112 in New Hampshire, 21-year-old Maura Murray had emailed her professors about a family death that never happened, withdrawn $280, and driven north alone. At 7:27 p.m., a neighbor reported her car in a snowbank. A bus driver stopped; Maura, shivering, refused help and said she had already called. At 7:46, police arrived. Car locked. Maura gone. A tracking dog followed her scent 100 yards, then lost it. Who picked her up in those nineteen minutes — or did no one?",
       "hashtags": "#mauramurray #missingperson #unsolved #newhampshire #mystery",
       "audio": "episodes/ep51-maura-murray/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep51-maura-murray/final_video.mp4",
       "next_episode": "ep52 Asha Degree — 2000, a nine-year-old walked out at night, her backpack found buried (verify facts first)",
-      "due_at": "2026-12-24T16:30:00.000Z"
+      "due_at": "2026-12-24T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-24T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 24 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep51 (45.1s, no title card, anomaly-first title, real question); TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected; YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
     }
   ]
 }
