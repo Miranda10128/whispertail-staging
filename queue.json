@@ -567,6 +567,17 @@
       "next_episode": "ep52 Asha Degree — 2000, a nine-year-old walked out at night, her backpack found buried (verify facts first)",
       "due_at": "2026-12-24T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-24T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 24 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep51 (45.1s, no title card, anomaly-first title, real question); TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected; YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
+    },
+    {
+      "id": "ep52-asha-degree",
+      "title": "Nine, afraid of the dark. Seen on a highway at 4 a.m. — Asha Degree",
+      "description": "She was nine, and afraid of the dark. At 4 a.m., drivers saw her walking a highway in a storm. On February 14, 2000, in Shelby, North Carolina, Asha Degree had been asleep at 2:30. By dawn she was gone, with a packed backpack. Two drivers saw her a mile from home, in driving rain. Then she vanished. Eighteen months later, her backpack was found buried, wrapped in trash bags, twenty-six miles away — with things inside that were not hers. Asha has never been found. Why would someone bury her backpack instead of destroying it?",
+      "hashtags": "#ashadegree #missingperson #unsolved #northcarolina #mystery",
+      "audio": "episodes/ep52-asha-degree/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep52-asha-degree/final_video.mp4",
+      "next_episode": "ep53 Andrew Gosden — 2007, a fourteen-year-old took a train to London and cameras never saw him again (verify facts first)",
+      "due_at": "2026-12-25T16:30:00.000Z"
     }
   ]
 }
