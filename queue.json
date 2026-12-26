@@ -586,10 +586,11 @@
       "description": "For ninety seconds, a masked stranger owned Chicago television. On November 22, 1987, at 9:14 p.m., WGN's news cut to a man in a Max Headroom mask, swaying in silence. Engineers killed it in seconds. Two hours later, he returned on WTTW, interrupting Doctor Who — and stayed ninety seconds, because nobody was at the transmitter to stop him. Someone had overpowered the stations' microwave links atop Chicago skyscrapers. The FCC and FBI investigated. No one was ever identified. Was it a prank by insiders, or outsiders who knew exactly where to aim?",
       "hashtags": "#maxheadroom #signalhijacking #chicago #unsolved #mystery",
       "audio": "episodes/ep53-max-headroom/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep53-max-headroom/final_video.mp4",
       "next_episode": "ep54 Zebb Quinn — 2000, a missing teenager's car found with lipstick lips on the window and a puppy inside (verify facts first; car-found date differs by source, avoid exact date)",
-      "due_at": "2026-12-26T16:30:00.000Z"
+      "due_at": "2026-12-26T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-26T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 26 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep53 (43.4s, no title card, anomaly-first title, real question); topic switched from previewed Andrew Gosden (famous case) per 2026-12-25 tightening to lesser-known single-clue; TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
     }
   ]
 }
