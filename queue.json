@@ -591,6 +591,17 @@
       "next_episode": "ep54 Zebb Quinn — 2000, a missing teenager's car found with lipstick lips on the window and a puppy inside (verify facts first; car-found date differs by source, avoid exact date)",
       "due_at": "2026-12-26T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-26T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 26 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep53 (43.4s, no title card, anomaly-first title, real question); topic switched from previewed Andrew Gosden (famous case) per 2026-12-25 tightening to lesser-known single-clue; TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched"
+    },
+    {
+      "id": "ep54-zebb-quinn",
+      "title": "Lipstick lips on the window. A puppy inside. — Zebb Quinn",
+      "description": "Lipstick lips on the rear window. A puppy inside. No driver. On January 2, 2000, in Asheville, North Carolina, eighteen-year-old Zebb Quinn left his Walmart shift at nine with a coworker, and vanished. His car turned up in a restaurant parking lot, headlights on, lips and an exclamation point drawn in pink lipstick on the back window. Inside: a puppy and a jacket that were not his, and a hotel key nobody could trace. In 2022, the coworker pleaded guilty as an accessory to murder. Zebb's body was never found. Nobody explained the puppy, or the lips. Was that car staged as a message, or abandoned in a panic?",
+      "hashtags": "#zebbquinn #missingperson #unsolved #asheville #mystery",
+      "audio": "episodes/ep54-zebb-quinn/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep54-zebb-quinn/final_video.mp4",
+      "next_episode": "ep55 Lead Masks case — 1966, Brazil, two men found on a hill wearing lead masks over their eyes (verify facts first)",
+      "due_at": "2026-12-27T16:30:00.000Z"
     }
   ]
 }
