@@ -615,6 +615,16 @@
       "next_episode": "ep56 previewed Flannan Isles lighthouse in ep55 outro, but ep13 already covered Flannan and missing-person topics are paused - switch to another anomaly-evidence case tomorrow night (verify facts first)",
       "due_at": "2026-12-28T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-28T16:30:00Z (08:30 Vancouver); queue re-verified showing 11:30 AM Dec 28 (America/Toronto) for both TikTok and YouTube; video via jsDelivr mirror; new format test batch ep48-57 ep55 (45.0s, no title card, anomaly-first title/first frame, two-choice closing question); TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube Public, Entertainment, not made for kids, Short; old failed YouTube entries (ep42/ep44/ep46 daily limit) left untouched; ep55 YouTube entry did not hit limit"
+    },
+    {
+      "id": "ep56-wow-signal",
+      "title": "72 seconds. 30 times louder. Never heard again. — The Wow! Signal",
+      "description": "72 seconds. 30 times louder than space itself. Then silence for 49 years. On August 15, 1977, Ohio State University's Big Ear radio telescope was listening for aliens when a narrowband signal near the 1420 MHz hydrogen line rose from Sagittarius, peaked at 30 times the background, and vanished. Days later, astronomer Jerry Ehman circled six characters on the printout — 6EQUJ5, a volume meter, not a message — and wrote one word beside it: Wow. The telescope had two feed horns; a signal from space should have hit both, three minutes apart. It hit only one. No telescope has heard it since. Was it a one-time hello, or nature clearing its throat?",
+      "hashtags": "#wowsignal #seti #space #unsolved #mystery",
+      "audio": "episodes/ep56-wow-signal/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep56-wow-signal/final_video.mp4",
+      "next_episode": "ep57 Cicada 3301 — 2012, an online puzzle recruited strangers (verify facts first; final episode of ep48-57 test batch)"
     }
   ]
 }
