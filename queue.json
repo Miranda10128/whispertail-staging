@@ -622,9 +622,11 @@
       "description": "72 seconds. 30 times louder than space itself. Then silence for 49 years. On August 15, 1977, Ohio State University's Big Ear radio telescope was listening for aliens when a narrowband signal near the 1420 MHz hydrogen line rose from Sagittarius, peaked at 30 times the background, and vanished. Days later, astronomer Jerry Ehman circled six characters on the printout — 6EQUJ5, a volume meter, not a message — and wrote one word beside it: Wow. The telescope had two feed horns; a signal from space should have hit both, three minutes apart. It hit only one. No telescope has heard it since. Was it a one-time hello, or nature clearing its throat?",
       "hashtags": "#wowsignal #seti #space #unsolved #mystery",
       "audio": "episodes/ep56-wow-signal/voiceover.mp3",
-      "status": "ready",
+      "status": "scheduled",
       "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep56-wow-signal/final_video.mp4",
-      "next_episode": "ep57 Cicada 3301 — 2012, an online puzzle recruited strangers (verify facts first; final episode of ep48-57 test batch)"
+      "next_episode": "ep57 Cicada 3301 — 2012, an online puzzle recruited strangers (verify facts first; final episode of ep48-57 test batch)",
+      "due_at": "2026-12-29T16:30:00.000Z",
+      "buffer_note": "scheduled via Buffer web 2026-12-29T16:30:00Z (08:30 Vancouver) TikTok only; queue re-verified showing 11:30 AM Dec 29 (America/Toronto); video via jsDelivr mirror; new format test batch ep48-57 ep56 (46.9s, no title card, anomaly-first title/first frame, two-choice closing question); topic switched from previewed Flannan Isles (ep13 done, missing-person paused) to Wow Signal anomaly-evidence; TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube grouped save failed: \"You have already scheduled the maximum number of posts YouTube allows in a day (0)\" - rolling 24h limit, not retried per instruction, YouTube entry not saved; old failed YouTube entries (ep42/ep44/ep46) untouched"
     }
   ]
 }
