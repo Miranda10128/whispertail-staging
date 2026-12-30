@@ -627,6 +627,17 @@
       "next_episode": "ep57 Cicada 3301 — 2012, an online puzzle recruited strangers (verify facts first; final episode of ep48-57 test batch)",
       "due_at": "2026-12-29T16:30:00.000Z",
       "buffer_note": "scheduled via Buffer web 2026-12-29T16:30:00Z (08:30 Vancouver) TikTok only; queue re-verified showing 11:30 AM Dec 29 (America/Toronto); video via jsDelivr mirror; new format test batch ep48-57 ep56 (46.9s, no title card, anomaly-first title/first frame, two-choice closing question); topic switched from previewed Flannan Isles (ep13 done, missing-person paused) to Wow Signal anomaly-evidence; TikTok AI-generated disclosure on (Contains AI-generated media); Facebook deselected (0 scheduled); YouTube grouped save failed: \"You have already scheduled the maximum number of posts YouTube allows in a day (0)\" - rolling 24h limit, not retried per instruction, YouTube entry not saved; old failed YouTube entries (ep42/ep44/ep46) untouched"
+    },
+    {
+      "id": "ep57-cicada-3301",
+      "title": "14 cities. One poster. Nobody signed it. — Cicada 3301",
+      "description": "One black image. Fourteen cities. Posters nobody admitted posting. On January 4, 2012, a white-on-black image appeared on 4chan: \"Hello. We are looking for highly intelligent individuals.\" Hidden inside it was a cipher that led to a phone number, three prime numbers — 3301, 509, 503 — and GPS coordinates. At those coordinates, in 14 cities from Warsaw to Seoul to Sydney, paper posters waited on poles: a cicada, and a QR code. The trail ended on Tor, then returned in 2013 and 2014, leaving the Liber Primus, a 58-page book of runes, most still unread. Nobody has proven who ran it. Was it a spy agency recruiting, or a private group building something stranger?",
+      "hashtags": "#cicada3301 #unsolved #puzzle #cryptography #mystery",
+      "audio": "episodes/ep57-cicada-3301/voiceover.mp3",
+      "status": "ready",
+      "video_url": "https://raw.githubusercontent.com/Miranda10128/whispertail-staging/main/episodes/ep57-cicada-3301/final_video.mp4",
+      "next_episode": "none previewed - ep57 is the final episode of the ep48-57 test batch; pivot proposal sent to Miranda 2026-12-29, awaiting her decision before ep58 spec",
+      "due_at": "2026-12-30T16:30:00.000Z"
     }
   ]
 }
